@@ -1,0 +1,34 @@
+demo/
+│
+├── src/
+│   └── test/
+│       ├── java/
+│       │   ├── BaseTest/
+│       │   │   └── BaseTest.java
+│       │   │
+│       │   ├── pageObjects/
+│       │   │   ├── Basepage.java
+│       │   │   ├── STAYEASE_01.java
+│       │   │   ├── STAYEASE_02.java
+│       │   │   └── ...
+│       │   │
+│       │   ├── testCases/
+│       │   │   ├── TC_STAYEASE_01.java
+│       │   │   ├── TC_STAYEASE_02.java
+│       │   │   └── ...
+│       │   │
+│       │   ├── utilities/
+│       │   │   ├── ExcelReader.java
+│       │   │   └── ExcelWriter.java
+│       │   │
+│       │   └── test_data_files/
+│       │       └── TestData.xlsx
+│       │
+│       └── resources/
+│           └── config.properties
+│
+├── test-output/
+├── screenshots/
+├── pom.xml
+├── testng.xml
+└── README.md

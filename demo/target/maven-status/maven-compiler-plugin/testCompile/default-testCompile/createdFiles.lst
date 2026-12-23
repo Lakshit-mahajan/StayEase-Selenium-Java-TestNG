@@ -1,0 +1,8 @@
+testcases\TC_STAYEASE_02.class
+pageobjects\Stayease_02.class
+utilities\Jsonreader.class
+pageobjects\basepageclass.class
+testcases\TC_STAYEASE_01.class
+basetest\basetestclass.class
+utilities\ExtentReportManager.class
+pageobjects\Stayease_01.class
